@@ -7,7 +7,7 @@ Machines     Parts        p         U
 2       1    2    6    7    10   
 3       2    5    6    
 4       1    2    3    4    6    8    9    
-5       12   3    4    6    8    
+5       1    2    3    4    6    8    
 6       7    8    
 7       2    3    5    6    
 8       1    2    6    7    
@@ -24,4 +24,5 @@ Machines     Parts        p         U
 Omega_1_Machines_List
 5    8   10
 Omega_2_Machines_List
+
 2    6    9
